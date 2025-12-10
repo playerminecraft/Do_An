@@ -1,0 +1,205 @@
+.block-search .nd-header-search {
+    width: 525px;
+    margin: auto;
+    position: relative;
+}
+
+.block-search .nd-header-search form {
+    margin-bottom: 0;
+    position: relative;
+}
+.block-search .nd-header-search form input {
+    width: 100%;
+    margin-bottom: 0;
+    height: 44px;
+    min-height: 44px;
+    line-height: 44px;
+    background: transparent;
+    outline: none;
+    padding: 0 70px 0 20px;
+    border: none;
+    overflow: hidden;
+    border-radius: 20px !important;
+    font-size: 14px;
+    color: #999ea1;
+    border: 1px solid #339538;
+}
+
+.block-search .nd-header-search form button {
+    position: absolute;
+    right: 0;
+    color: #000000;
+    padding: 0;
+    height: 42px;
+    width: 85px;
+    top: 0;
+    border-radius: 50%;
+}
+
+.block-search .nd-header-search .results-box {
+    color: #000;
+    position: absolute;
+    top: 100%;
+    z-index: 9999;
+    width: 100%;
+    background-color: #fff;
+    -webkit-box-shadow: 0px 2px 6px 0px rgba(50, 50, 50, 0.33);
+    -moz-box-shadow: 0px 2px 6px 0px rgba(50,50,50,0.33);
+    box-shadow: 0px 2px 6px 0px rgba(50, 50, 50, 0.33);
+}
+
+.header .middle-header .header-right .hotline-header{
+    display: flex;
+    align-items: center;
+}
+
+.header .middle-header .header-right .hotline-header .content
+ {
+    line-height: initial;
+}
+
+.header .middle-header .header-right .hotline-header .content p {
+    margin-bottom: 0;
+    font-size: 15px;
+    font-weight: 400;
+    color: #339538;
+}
+
+.header .middle-header .header-right .hotline-header .content a
+ {
+    font-size: 18px;
+    font-weight: bold;
+    color: #339538;
+}
+
+.header .logo
+ {
+    display: inline-block;
+    overflow: hidden;
+}
+
+.header .logo img
+ {
+    max-width: 110px;
+}
+
+.header .middle-header {
+    padding: 5px 0;
+    position: relative;
+}
+
+/***** Site-nav *****/
+.header .site-nav
+ {
+    background: #339538;
+}
+.header .site-nav .inner {
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    align-items: center;
+}
+
+.bg-header-nav .header-nav>ul.item_big {
+        text-align: left;
+        margin: 0;
+        padding: 0;
+}
+
+.bg-header-nav .header-nav>ul.item_big>li.nav-item
+ {
+        display: inline-block;
+        position: relative;
+        margin-right: 0px;
+        margin-left: 0px;
+        border-radius: 0px;
+        padding: 0px;
+}
+
+.bg-header-nav .header-nav>ul.item_big>li.nav-item:first-child>a {
+        padding-left: 0;
+}
+
+ .bg-header-nav .header-nav>ul.item_big>li.active>a {
+        color: #f29f33;
+}
+
+ .bg-header-nav .header-nav>ul.item_big>li.nav-item
+ {
+        display: inline-block;
+        position: relative;
+        margin-right: 0px;
+        margin-left: 0px;
+        border-radius: 0px;
+        padding: 0px;
+}
+
+.bg-header-nav .header-nav>ul.item_big>li.nav-item>a
+ {
+        display: block;
+        text-align: left;
+        padding: 0px 15px;
+        font-size: 15px;
+        font-family: "montserrat", sans-serif;
+        font-weight: bold;
+        position: relative;
+        text-decoration: none;
+        color: #fff;
+        font-weight: 500;
+}
+
+.header .group-account {
+    padding: 0;
+    margin: 0;
+    text-align: right;
+}
+
+.header .group-account .user {
+    position: relative;
+}
+
+.header .group-account li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.header .middle-header .header-right{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.header .middle-header .header-right .hotline-header .content a
+ {
+    font-size: 18px;
+    font-weight: bold;
+    color: #339538;
+    text-decoration: none;
+    background: transparent;
+}
+.header .middle-header .header-right .hotline-header .svg
+ {
+    margin-right: 10px;
+    color: #339538;
+}
+
+.login .nav-item {
+    display: inline-block;
+    position: relative;
+    margin-right: 0px;
+    margin-left: 0px;
+    border-radius: 0px;
+    padding: 0px;
+}
+
+.login .a-img{
+       display: block;
+    text-align: left;
+    padding: 0px 15px;
+    font-size: 15px;
+    font-family: "montserrat", sans-serif;
+    font-weight: bold;
+    position: relative;
+    text-decoration: none !important; 
+    color: #fff;
+    font-weight: 500;
+}

@@ -1,0 +1,42 @@
+/* Tổng thể breadcrumb */
+.breadcrumb {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    padding: 10px 20px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 16px;
+    color: #555;
+    margin: 20px auto;
+}
+
+/* Căn giữa trong container */
+.container {
+    text-align: center;
+}
+
+/* Link trang chủ */
+.breadcrumb-item-home a {
+    text-decoration: none;
+    color: #7C5150;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-item-home a:hover {
+    color: #e0e019;
+}
+
+/* Dấu mũi tên giữa các phần */
+.breadcrumb-item-arrow {
+    margin: 0 10px;
+    color: #999;
+    font-weight: bold;
+}
+
+/* Trang hiện tại */
+.breadcrumb-item-page {
+    color: #339538;
+    font-weight: bold;
+}

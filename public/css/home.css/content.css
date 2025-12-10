@@ -1,0 +1,5 @@
+.article-content p img {
+    height: 1em;       /* bằng chiều cao chữ */
+    width: auto;       /* giữ tỉ lệ */
+    vertical-align: middle; /* căn giữa theo dòng chữ */
+}
